@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">House pepper and dipping sauces</title>
+  <rect width="640" height="480" fill="#fff7ef"/>
+  <ellipse cx="320" cy="320" rx="232" ry="90" fill="#ded3c6"/>
+  <ellipse cx="320" cy="303" rx="218" ry="83" fill="#fff"/>
+  <ellipse cx="235" cy="260" rx="112" ry="99" fill="#d6c6b4"/>
+  <ellipse cx="235" cy="247" rx="105" ry="91" fill="#fff"/>
+  <ellipse cx="235" cy="246" rx="80" ry="66" fill="#bd302c"/>
+  <ellipse cx="405" cy="260" rx="112" ry="99" fill="#d6c6b4"/>
+  <ellipse cx="405" cy="247" rx="105" ry="91" fill="#fff"/>
+  <ellipse cx="405" cy="246" rx="80" ry="66" fill="#4e773e"/>
+  <g fill="#efb44b">
+    <circle cx="210" cy="232" r="7"/><circle cx="254" cy="255" r="6"/><circle cx="277" cy="226" r="5"/>
+    <circle cx="378" cy="233" r="6"/><circle cx="414" cy="262" r="7"/><circle cx="439" cy="226" r="5"/>
+  </g>
+  <g fill="#f08a4d">
+    <circle cx="177" cy="256" r="5"/><circle cx="235" cy="279" r="5"/><circle cx="391" cy="215" r="5"/>
+  </g>
+</svg>

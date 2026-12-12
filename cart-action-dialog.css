@@ -1,0 +1,122 @@
+.cart-action-dialog {
+  width: min(440px, calc(100% - 32px));
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgba(31, 31, 31, 0.08);
+  border-radius: 20px;
+  color: var(--ink, #1f1f1f);
+  background: #fff;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+}
+
+.cart-action-dialog::backdrop {
+  background: rgba(20, 20, 20, 0.56);
+  backdrop-filter: blur(3px);
+}
+
+.cart-action-dialog-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 34px 30px 28px;
+  text-align: center;
+}
+
+.cart-action-check {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 18px;
+  place-items: center;
+  border-radius: 50%;
+  color: #15803d;
+  background: #eaf8ef;
+}
+
+.cart-action-check svg {
+  width: 29px;
+  height: 29px;
+  fill: currentColor;
+}
+
+.cart-action-eyebrow {
+  margin: 0 0 9px;
+  color: #15803d;
+  font: 800 11px/1.4 var(--font-body, Arial, sans-serif);
+  letter-spacing: 1.2px;
+}
+
+.cart-action-dialog h2 {
+  margin: 0;
+  color: var(--ink, #1f1f1f);
+  font: 700 25px/1.2 var(--font-head, Arial, sans-serif);
+}
+
+.cart-action-message {
+  margin: 12px 0 0;
+  color: var(--ink-soft, #555);
+  font: 400 16px/1.55 var(--font-body, Arial, sans-serif);
+}
+
+.cart-action-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+  margin-top: 25px;
+}
+
+.cart-action-buttons button {
+  min-height: 48px;
+  padding: 10px 13px;
+  border: 1px solid #dfe2e5;
+  border-radius: 9px;
+  font: 700 14px/1.25 var(--font-body, Arial, sans-serif);
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cart-action-buttons button:hover {
+  transform: translateY(-1px);
+}
+
+.cart-action-continue {
+  color: var(--ink, #1f1f1f);
+  background: #fff;
+}
+
+.cart-action-continue:hover {
+  border-color: #aeb4bb;
+  background: #f7f8f9;
+}
+
+.cart-action-checkout {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-color: var(--primary, #d32f2f) !important;
+  color: #fff;
+  background: var(--primary, #d32f2f);
+}
+
+.cart-action-checkout:hover {
+  background: var(--primary-hover, #b71c1c);
+}
+
+@media (max-width: 480px) {
+  .cart-action-dialog-content {
+    padding: 29px 20px 22px;
+  }
+
+  .cart-action-dialog h2 {
+    font-size: 22px;
+  }
+
+  .cart-action-buttons button {
+    min-height: 46px;
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+}

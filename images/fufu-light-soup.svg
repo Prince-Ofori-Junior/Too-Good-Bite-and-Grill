@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">Fufu with goat light soup</title>
+  <rect width="640" height="480" fill="#fff7ef"/>
+  <ellipse cx="320" cy="270" rx="232" ry="153" fill="#d8cbbd"/>
+  <ellipse cx="320" cy="252" rx="220" ry="143" fill="#fff"/>
+  <ellipse cx="320" cy="246" rx="186" ry="112" fill="#c84b2a"/>
+  <ellipse cx="320" cy="238" rx="166" ry="88" fill="#e4773e"/>
+  <path d="M153 229c20-27 50-30 70-9 15 16 12 34-6 45-23 13-54 7-70-8-10-9-7-18 6-28z" fill="#683d29"/>
+  <path d="M274 274c19-25 46-27 65-8 14 14 12 31-6 42-20 12-50 7-65-7-10-9-7-17 6-27z" fill="#71432b"/>
+  <path d="M393 202c20-26 49-29 68-9 15 15 12 33-6 44-22 13-53 7-68-8-10-9-7-17 6-27z" fill="#70402a"/>
+  <path d="M205 309c15-19 38-22 53-7 11 12 9 25-5 34-17 10-40 5-52-6-8-7-6-14 4-21z" fill="#875033"/>
+  <g fill="#f6c267">
+    <circle cx="238" cy="202" r="7"/><circle cx="357" cy="190" r="6"/>
+    <circle cx="448" cy="251" r="7"/><circle cx="338" cy="304" r="6"/>
+    <circle cx="189" cy="270" r="6"/>
+  </g>
+  <path d="M395 109c28-44 85-48 111-13 23 30 5 76-31 98-30 18-73 16-93-10-17-23-8-50 13-75z" fill="#f6f0df" stroke="#d8cbbd" stroke-width="7"/>
+  <path d="M422 117c22-25 56-23 70-1 13 20 2 47-22 61-22 13-50 10-62-8-10-16-3-37 14-52z" fill="#fffdf5"/>
+</svg>

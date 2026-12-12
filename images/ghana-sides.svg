@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">Golden fried plantain and local sides</title>
+  <rect width="640" height="480" fill="#fff7ef"/>
+  <ellipse cx="320" cy="270" rx="235" ry="151" fill="#ddd2c5"/>
+  <ellipse cx="320" cy="252" rx="219" ry="137" fill="#fff"/>
+  <ellipse cx="320" cy="250" rx="181" ry="104" fill="#f3eadc"/>
+  <g fill="#e8a82f" stroke="#c87922" stroke-width="4">
+    <path d="M149 197c25-25 72-31 101-12 17 11 14 28-5 41-28 19-73 21-97 5-17-11-16-22 1-34z"/>
+    <path d="M173 248c29-17 75-15 98 6 14 14 8 30-13 39-31 13-73 7-93-11-14-13-10-25 8-34z"/>
+    <path d="M244 300c27-20 70-23 96-7 18 11 17 27-2 40-27 18-70 20-94 4-17-11-17-24 0-37z"/>
+    <path d="M342 170c28-20 71-22 97-5 17 11 15 27-4 39-28 17-70 17-94 1-16-11-15-23 1-35z"/>
+    <path d="M364 233c29-18 73-16 96 4 15 14 10 30-11 40-29 14-74 9-94-9-15-13-11-25 9-35z"/>
+  </g>
+  <path d="M433 307c21-32 62-37 88-14 21 18 17 43-10 56-30 15-71 6-84-18-5-9-3-16 6-24z" fill="#d13b2f"/>
+  <path d="M444 316c20-16 46-17 62-3" fill="none" stroke="#f19b65" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#5a8145">
+    <path d="M257 152c13-23 33-25 46-5-13 18-28 20-46 5z"/>
+    <path d="M281 151c0-24 15-34 35-22-4 20-15 28-35 22z"/>
+  </g>
+</svg>

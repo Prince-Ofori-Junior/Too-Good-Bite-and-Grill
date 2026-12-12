@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">Red red stew with fried plantain</title>
+  <rect width="640" height="480" fill="#fff7ef"/>
+  <ellipse cx="320" cy="254" rx="226" ry="172" fill="#ddd2c5"/>
+  <ellipse cx="320" cy="244" rx="212" ry="158" fill="#fff"/>
+  <ellipse cx="320" cy="244" rx="174" ry="122" fill="#7e251d"/>
+  <path d="M170 214c34-32 75-36 106-11 20 17 20 38-3 52-28 17-70 8-102-13-15-10-15-19-1-28z" fill="#bd4928"/>
+  <path d="M258 283c28-31 70-35 101-10 20 16 17 38-6 52-30 17-72 8-100-14-13-10-11-18 5-28z" fill="#a83c25"/>
+  <path d="M351 192c29-26 67-28 94-7 19 14 18 34-4 47-27 16-65 9-91-8-15-10-14-20 1-32z" fill="#d0582d"/>
+  <g fill="#f3d9ac">
+    <ellipse cx="205" cy="217" rx="7" ry="5"/><ellipse cx="231" cy="238" rx="7" ry="5"/>
+    <ellipse cx="292" cy="295" rx="7" ry="5"/><ellipse cx="328" cy="311" rx="7" ry="5"/>
+    <ellipse cx="381" cy="194" rx="7" ry="5"/><ellipse cx="419" cy="212" rx="7" ry="5"/>
+    <ellipse cx="354" cy="252" rx="7" ry="5"/><ellipse cx="279" cy="205" rx="7" ry="5"/>
+  </g>
+  <g fill="#f2bc47" stroke="#d88d27" stroke-width="4">
+    <path d="M399 104c29-9 68 8 81 30 12 21-4 43-34 47-32 4-68-15-76-37-7-18 4-33 29-40z"/>
+    <path d="M442 276c28-8 67 8 78 30 11 22-4 42-33 46-32 4-67-14-76-36-8-19 4-33 31-40z"/>
+    <path d="M116 289c28-9 66 8 77 30 11 21-4 42-33 46-31 4-67-15-76-36-7-19 4-33 32-40z"/>
+  </g>
+  <g fill="#578047">
+    <path d="M318 139c-18-22-9-39 16-43 5 25-1 39-16 43z"/>
+    <path d="M323 141c9-28 28-34 48-18-12 21-28 27-48 18z"/>
+    <path d="M259 254c-15-19-7-34 14-37 5 21 0 34-14 37z"/>
+    <path d="M264 256c8-24 25-29 41-15-10 18-24 23-41 15z"/>
+  </g>
+</svg>

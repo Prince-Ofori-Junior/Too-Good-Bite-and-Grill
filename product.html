@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en-GH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="View Ghanaian favourites, charcoal grills and sharing platters from Too Good Bites & Grill in New Edubiase.">
+  <title>Dish Details | Too Good Bites &amp; Grill</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=53">
+  <link rel="stylesheet" href="product-details.css?v=23">
+  <link rel="stylesheet" href="mobile.css?v=37">
+  <link rel="stylesheet" href="page-typography.css?v=1">
+  <link rel="stylesheet" href="whatsapp-float.css?v=1">
+  <link rel="stylesheet" href="cart-action-dialog.css?v=1">
+  <script src="search-utils.js?v=1" defer></script>
+  <script src="product-details.js?v=13" defer></script>
+  <script src="cart-action-dialog.js?v=1" defer></script>
+</head>
+
+<body class="product-page">
+
+  <div class="announcement">
+    <span class="announce-location">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-13a7 7 0 1 0-14 0c0 6.8 7 13 7 13Zm0-9.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z" fill="currentColor"/></svg>
+      <span>New Edubiase, Ghana</span>
+    </span>
+    <div class="announcement-socials" role="group" aria-label="Social media">
+      <span class="social-icon" role="img" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+      </span>
+      <span class="social-icon" role="img" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.6 1.6-1.6h1.7V3.8c-.3 0-1.4-.1-2.7-.1-2.8 0-4.7 1.7-4.7 4.8V10H6.5v3h2.9v8h4.1Z" fill="currentColor"/></svg>
+      </span>
+      <a class="social-icon" href="https://wa.me/233595856187" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3ZM12.1 21.6c-1.7 0-3.4-.5-4.8-1.3l-.3-.2-3.9 1 1-3.8-.2-.4a9.7 9.7 0 1 1 8.2 4.7Zm5.3-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.1-1.3-.1-.1-.3-.2-.6-.4Z" fill="currentColor"/></svg>
+      </a>
+    </div>
+  </div>
+
+<header class="site-header">
+
+  <!-- TOP ROW: LOGO, SEARCH AND CART -->
+  <div class="header-top">
+
+    <a class="brand" href="index.html#home" aria-label="Too Good Bites & Grill home">
+      <img class="brand-logo" src="images/Too%20Good%20Bite%20and%20Grill%20Badge.png" alt="Too Good Bite and Grill">
+    </a>
+
+    <div class="header-search-wrap" id="headerSearchWrap">
+      <form class="header-search" id="headerSearchForm">
+        <input
+          type="search"
+          id="headerSearchInput"
+          placeholder="Search products or categories..."
+          autocomplete="off"
+        >
+        <button type="submit" aria-label="Search">⌕</button>
+      </form>
+
+      <div class="search-suggestions" id="searchSuggestions"></div>
+    </div>
+
+    <div class="header-actions">
+
+      <button class="cart-button" id="cartOpen" aria-label="Open order bag">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-label">Order</span>
+        <span id="cartCount">0</span>
+      </button>
+
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation" aria-expanded="false">
+          <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+          </span>
+        </button>
+
+    </div>
+
+  </div>
+
+  <!-- SECOND ROW: NAVIGATION -->
+  <div class="header-nav">
+    <nav id="navigation">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#catalogue" class="nav-link active">Menu</a>
+      <a href="index.html#solutions" class="nav-link">Catering</a>
+      <a href="contact.html?type=booking" class="nav-link">Book a table</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </div>
+
+</header>
+
+  <main>
+    <section class="product-details-section">
+      <div class="product-details-container">
+
+        <div class="product-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="index.html#catalogue">Menu</a>
+          <span>/</span>
+          <span id="breadcrumbProduct">Dish details</span>
+        </div>
+
+        <div id="productDetails">
+          <div class="product-loading">
+            <div class="loading-spinner"></div>
+            <p>Loading dish details...</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="product-benefits">
+      <div class="product-benefit">
+        <span>01</span>
+        <div>
+          <strong>Fresh ingredients</strong>
+          <p>Marinated daily with herbs, spices, and quality cuts.</p>
+        </div>
+      </div>
+
+      <div class="product-benefit">
+        <span>02</span>
+        <div>
+          <strong>Cooked to order</strong>
+          <p>Prepared hot off the charcoal grill when you place your order.</p>
+        </div>
+      </div>
+
+      <div class="product-benefit">
+        <span>03</span>
+        <div>
+          <strong>Pickup &amp; delivery</strong>
+          <p>Fast doorstep delivery across New Edubiase or quick kitchen pickup.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="related-products-section">
+      <div class="product-details-container">
+        <div class="related-heading">
+          <div>
+            <div class="eyebrow"><span></span> KEEP EXPLORING</div>
+            <h2>Related <em>dishes.</em></h2>
+          </div>
+
+          <a href="index.html#catalogue">View full menu ↗</a>
+        </div>
+
+        <div class="related-products-grid" id="relatedProducts"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CART OVERLAY -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- SHOPPING CART -->
+  <aside class="cart-drawer" id="cartDrawer"
+    aria-label="Order bag" aria-hidden="true">
+
+    <div class="drawer-head">
+      <div>
+        <small>YOUR SELECTION</small>
+        <h3>Your order <span id="drawerCount">0</span></h3>
+      </div>
+      <button class="close-btn" id="cartClose" aria-label="Close order bag">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-bottom">
+      <div class="subtotal">
+        <span>Estimated subtotal</span>
+        <b id="cartTotal">GH₵ 0.00</b>
+      </div>
+
+      <p>
+        Spice preferences, sides and delivery fees are confirmed with our kitchen.
+      </p>
+
+      <button class="button primary checkout" id="checkout">
+        Send order on WhatsApp ↗
+      </button>
+
+      <a class="button checkout-call" href="tel:+233595856187">
+        ☎ Call to Order
+      </a>
+    </div>
+  </aside>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true" aria-label="Main navigation">
+    <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+    <div class="mobile-nav-panel">
+      <div class="mobile-nav-header">
+        <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close navigation">×</button>
+        <a href="index.html#home" class="mobile-brand">
+          <img class="brand-logo" src="images/Too%20Good%20Bite%20and%20Grill%20Badge.png" alt="Too Good Bite and Grill">
+        </a>
+      </div>
+
+
+      <ul class="mobile-nav-list" role="menubar">
+        <li role="none"><a href="index.html#home" class="mobile-nav-link" role="menuitem">Home</a></li>
+        <li role="none"><a href="index.html#catalogue" class="mobile-nav-link" role="menuitem">Menu</a></li>
+        <li role="none"><a href="index.html#solutions" class="mobile-nav-link" role="menuitem">Catering</a></li>
+        <li role="none"><a href="contact.html?type=booking" class="mobile-nav-link" role="menuitem">Book a table</a></li>
+        <li role="none"><a href="contact.html" class="mobile-nav-link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <div class="mobile-nav-divider"></div>
+
+      <div class="mobile-nav-contact">
+        <p class="mobile-nav-label">Get in touch</p>
+        <a href="tel:+233595856187" class="mobile-nav-contact-item">
+          <span>☎</span> +233 59 585 6187
+        </a>
+        <a href="mailto:hello@toogoodbites.com" class="mobile-nav-contact-item">
+          <span>✉</span> hello@toogoodbites.com
+        </a>
+        <a href="contact.html" class="mobile-nav-contact-item">
+          <span>↗</span> Contact page
+        </a>
+      </div>
+
+      <div class="mobile-nav-actions">
+        <button class="mobile-nav-btn primary" id="mobileCartOpen">
+          <span>🛒</span> View Order <span id="mobileCartCount">0</span>
+        </button>
+        <a href="https://wa.me/233595856187" class="mobile-nav-btn secondary" target="_blank" rel="noopener">
+          <span>✳</span> Order on WhatsApp
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <footer>
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="index.html#home">
+          <img class="brand-logo" src="images/Too%20Good%20Bite%20and%20Grill%20Badge.png" alt="Too Good Bite and Grill">
+        </a>
+        <p>
+          Ghanaian favourites, charcoal-grilled meats, burgers and refreshing
+          local drinks served fresh in New Edubiase, Ghana.
+        </p>
+      </div>
+      <div>
+        <b>Explore</b>
+        <a href="index.html#catalogue">Full menu</a>
+        <a href="index.html#solutions">Event catering</a>
+        <a href="contact.html?type=booking">Book a table</a>
+        <a href="contact.html">Contact us</a>
+      </div>
+      <div>
+        <b>Categories</b>
+        <a href="category.html?category=salads">Salads</a>
+        <a href="category.html?category=rice">Rice</a>
+        <a href="category.html?category=banku">Fries</a>
+        <a href="category.html?category=grilled">Grilled Foods</a>
+        <a href="category.html?category=drinks">Drinks</a>
+        <a href="category.html?category=pizza">Pizza</a>
+        <a href="category.html?category=burgers">Burgers</a>
+        <a href="category.html?category=platters">Sharing Platters</a>
+      </div>
+      <div>
+        <b>Contact</b>
+        <span>New Edubiase, Ghana</span>
+        <span>Dine-in · Pickup · Delivery</span>
+        <a href="tel:+233595856187">+233 59 585 6187</a>
+        <a href="mailto:hello@toogoodbites.com">hello@toogoodbites.com</a>
+        <a href="contact.html">Contact page ↗</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Too Good Bites &amp; Grill. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <div class="product-toast" id="productToast" role="status" aria-live="polite"></div>
+
+  <a class="whatsapp-float" href="https://wa.me/233595856187?text=Hello%20Too%20Good%20Bites%20%26%20Grill" target="_blank" rel="noopener" aria-label="Chat with Too Good Bites on WhatsApp" title="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.83 11.83 0 0 0 12.1 0C5.57 0 .26 5.31.26 11.84c0 2.09.55 4.13 1.6 5.93L.16 24l6.38-1.67a11.83 11.83 0 0 0 5.56 1.39h.01c6.53 0 11.84-5.31 11.84-11.84 0-3.16-1.23-6.13-3.43-8.4ZM12.1 21.7h-.01a9.83 9.83 0 0 1-5.01-1.37l-.36-.21-3.79.99 1.01-3.69-.23-.38a9.83 9.83 0 1 1 8.39 4.66Zm5.39-7.37c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.65.15-.2.29-.75.95-.92 1.14-.17.2-.34.22-.63.08-.29-.15-1.23-.45-2.34-1.44-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.51.14-.17.19-.29.29-.49.1-.2.05-.37-.02-.52-.08-.15-.65-1.57-.9-2.15-.24-.57-.48-.49-.65-.5h-.56c-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.43 0 1.44 1.04 2.82 1.19 3.01.15.2 2.05 3.13 4.97 4.39.69.3 1.23.48 1.65.61.69.22 1.31.19 1.8.12.55-.08 1.73-.71 1.97-1.39.24-.69.24-1.28.17-1.4-.07-.12-.27-.2-.56-.34Z"/></svg>
+  </a>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">Charcoal-grilled meat with fresh sides</title>
+  <rect width="640" height="480" fill="#fff7ef"/>
+  <ellipse cx="320" cy="266" rx="236" ry="157" fill="#dfd5c9"/>
+  <ellipse cx="320" cy="250" rx="220" ry="143" fill="#fff"/>
+  <ellipse cx="320" cy="248" rx="184" ry="108" fill="#f3eadc"/>
+  <path d="M142 229c24-48 84-74 142-51 49 19 63 64 37 99-26 35-96 48-149 24-37-17-48-43-30-72z" fill="#793321"/>
+  <path d="M323 203c24-41 78-59 124-37 40 20 48 59 23 89-27 31-84 39-129 19-33-15-39-43-18-71z" fill="#9a4328"/>
+  <path d="M302 286c21-28 63-38 96-20 29 16 31 44 8 65-25 22-69 25-99 8-23-14-25-34-5-53z" fill="#60301f"/>
+  <g stroke="#e4a35c" stroke-width="8" stroke-linecap="round" opacity=".8">
+    <path d="m178 205 83 80"/><path d="m205 184 83 80"/><path d="m353 203 71 65"/><path d="m371 181 70 64"/>
+    <path d="m323 298 48 37"/><path d="m339 280 48 37"/>
+  </g>
+  <g fill="#4d7a45">
+    <path d="M153 146c20-30 47-31 63-5-20 23-42 25-63 5z"/>
+    <path d="M192 139c-1-32 19-46 47-31-5 27-21 38-47 31z"/>
+    <path d="M459 307c19-29 45-31 61-6-19 23-40 25-61 6z"/>
+    <path d="M494 300c0-31 20-44 46-29-5 26-21 36-46 29z"/>
+  </g>
+  <circle cx="470" cy="161" r="20" fill="#cf4a32"/>
+  <circle cx="487" cy="183" r="17" fill="#e17143"/>
+  <path d="M132 298c29-17 63-13 78 9 10 16 1 32-19 38-25 8-56-1-68-20-8-12-5-20 9-27z" fill="#e6a936"/>
+  <path d="M133 296c23-7 49 1 62 18" fill="none" stroke="#f6ce69" stroke-width="7" stroke-linecap="round"/>
+</svg>

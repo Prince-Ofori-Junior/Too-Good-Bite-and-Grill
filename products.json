@@ -1,0 +1,521 @@
+[
+  {
+    "id": "p1",
+    "category": "Grills",
+    "price": 85,
+    "name": "Smoky Charcoal Quarter Chicken",
+    "image": "./images/Chicken Salad.jpg",
+    "alt": "Smoky charcoal-grilled quarter chicken",
+    "description": "Flame-kissed quarter chicken marinated in ginger, garlic, and house grill spices, served with smoky pepper sauce."
+  },
+  {
+    "id": "p5",
+    "category": "Natural Juices",
+    "price": 25,
+    "name": "Chilled Spiced Sobolo",
+    "image": "./images/sobolo-drink.svg",
+    "alt": "Chilled spiced hibiscus sobolo drink",
+    "description": "Refreshing hibiscus flower infusion brewed with fresh pineapple, cloves, and ginger, served ice cold."
+  },
+  {
+    "id": "p6",
+    "category": "Sides",
+    "price": 40,
+    "name": "Crispy Spiced Kelewele",
+    "image": "./images/red-red.svg",
+    "alt": "Crispy spiced fried plantain kelewele",
+    "description": "Sweet ripe plantain cubes tossed in ginger, cayenne, and cloves, fried golden and served with roasted peanuts."
+  },
+  {
+    "id": "p7",
+    "category": "Platters",
+    "price": 260,
+    "name": "Grill Combo for Two",
+    "image": "./images/Jollof rice.jpg",
+    "alt": "Charcoal grill platter for two",
+    "description": "Half grilled chicken, beef suya skewers, spicy wings, yam chips, jollof rice, and two signature dipping sauces."
+  },
+  {
+    "id": "p8",
+    "category": "Platters",
+    "price": 450,
+    "name": "Family Feast",
+    "image": "./images/Jollof rice.jpg",
+    "alt": "Large family feast grill platter",
+    "description": "Full charcoal chicken, pork ribs, beef suya, grilled tilapia, party jollof, fried rice, and kelewele for four."
+  },
+  {
+    "id": "p9",
+    "category": "Grills",
+    "price": 165,
+    "name": "Honey-Glazed Pork Ribs",
+    "image": "./images/grilled-meat.svg",
+    "alt": "Honey-glazed barbecue pork ribs",
+    "description": "Slow-roasted pork ribs finished over open charcoal with a sticky honey-garlic BBQ glaze."
+  },
+  {
+    "id": "p12",
+    "category": "Natural Juices",
+    "price": 30,
+    "name": "Fresh Pineapple & Ginger Cooler",
+    "image": "./images/sobolo-drink.svg",
+    "alt": "Fresh pineapple and ginger juice cooler",
+    "description": "Cold-pressed sweet Ghanaian pineapple blended with zesty ginger root and a hint of mint."
+  },
+  {
+    "id": "p13",
+    "category": "Grills",
+    "price": 95,
+    "name": "Pepper-Crusted Beef Skewers",
+    "image": "./images/grilled-meat.svg",
+    "alt": "Spiced beef suya skewers",
+    "description": "Tender beef strips dusted in roasted peanut-spice suya rub, flame-seared with sliced red onions and tomatoes."
+  },
+  {
+    "id": "p14",
+    "category": "Milkshakes",
+    "price": 55,
+    "name": "Creamy Oreo & Vanilla Milkshake",
+    "image": "./images/milkshake.svg",
+    "alt": "Creamy Oreo and vanilla milkshake",
+    "description": "Thick hand-spun vanilla bean ice cream blended with crushed chocolate cookies and topped with whipped cream."
+  },
+  {
+    "id": "p15",
+    "category": "Sides",
+    "price": 65,
+    "name": "Loaded Fries",
+    "image": "./images/Loaded Fries at Too Good Bites and Grill.png",
+    "alt": "Loaded fries topped with cheese and grilled chicken",
+    "description": "Crispy golden fries smothered in warm cheddar cheese sauce, diced grilled chicken, and jalapeño drizzle."
+  },
+  {
+    "id": "p16",
+    "category": "Sides",
+    "price": 35,
+    "name": "Charred Sweet Corn on the Cob",
+    "image": "./images/ghana-sides.svg",
+    "alt": "Charred sweet corn with herb butter",
+    "description": "Flame-roasted sweet corn brushed with melted garlic-herb butter and a light sprinkle of sea salt."
+  },
+  {
+    "id": "p17",
+    "category": "Grills",
+    "price": 140,
+    "name": "Whole Flame-Grilled Tilapia",
+    "image": "./images/Grill Fish.jpg",
+    "alt": "Whole charcoal-grilled tilapia",
+    "description": "Fresh whole tilapia marinated in herbs and green pepper sauce, grilled to flaky perfection with banku or yam."
+  },
+  {
+    "id": "p20",
+    "category": "Platters",
+    "price": 290,
+    "name": "Wings & Ribs Party Box",
+    "image": "./images/Jollof rice.jpg",
+    "alt": "Wings, ribs, and fries party box",
+    "description": "12 glazed wings, half rack of smoky ribs, double portion of seasoned fries, and three signature dips."
+  },
+  {
+    "id": "p21",
+    "category": "Grills",
+    "price": 195,
+    "name": "Herb & Garlic Lamb Chops",
+    "image": "./images/grilled-meat.svg",
+    "alt": "Herb and garlic grilled lamb chops",
+    "description": "Juicy prime lamb chops seared over hot coals with rosemary, crushed garlic, and cracked black pepper."
+  },
+  {
+    "id": "p24",
+    "category": "Platters",
+    "price": 320,
+    "name": "Seafood Grill",
+    "image": "./images/Grill Fish.jpg",
+    "alt": "Seafood and grilled tilapia platter",
+    "description": "Whole grilled tilapia, garlic-butter prawns, calamari rings, fried yam, and spicy pepper sauce for sharing."
+  },
+  {
+    "id": "p25",
+    "category": "Grills",
+    "price": 90,
+    "name": "BBQ Glazed Chicken Wings",
+    "image": "./images/grilled-meat.svg",
+    "alt": "BBQ glazed charcoal chicken wings",
+    "description": "Eight succulent chicken wings char-grilled and tossed in your choice of smoky BBQ, honey-garlic, or hot pepper."
+  },
+  {
+    "id": "p28",
+    "category": "Platters",
+    "price": 210,
+    "name": "Suya & Kelewele Box",
+    "image": "./images/Jollof rice.jpg",
+    "alt": "Beef suya and spiced kelewele platter",
+    "description": "Generous double serving of spicy beef suya, crispy kelewele, gizzard skewers, and roasted groundnuts."
+  },
+  {
+    "id": "p29",
+    "category": "Fresh Smoothies",
+    "price": 45,
+    "name": "Mango & Passionfruit Smoothie",
+    "image": "./images/sobolo-drink.svg",
+    "alt": "Fresh mango and passionfruit smoothie",
+    "description": "Velvety tropical blend of ripe mangoes, tangy passionfruit, and chilled yogurt."
+  },
+  {
+    "id": "p31",
+    "category": "Platters",
+    "price": 420,
+    "name": "Office Lunch Pack",
+    "image": "./images/Jollof rice.jpg",
+    "alt": "Corporate office lunch pack bundle",
+    "description": "Five individual meal boxes of party jollof or fried rice, grilled chicken, kelewele, and chilled sobolo."
+  },
+  {
+    "id": "p32",
+    "category": "Soft Drinks",
+    "price": 40,
+    "name": "Iced Caramel Latte",
+    "image": "./images/milkshake.svg",
+    "alt": "Iced caramel latte coffee",
+    "description": "Rich double espresso poured over cold milk, ice, and salted caramel drizzle."
+  },
+  {
+    "id": "p33",
+    "category": "Sides",
+    "price": 45,
+    "name": "Golden Yam Chips & Shito Dip",
+    "image": "./images/ghana-sides.svg",
+    "alt": "Crispy fried yam chips with shito",
+    "description": "Hand-cut puna yam fries fried crisp on the outside, fluffy inside, served with rich house black shito."
+  },
+  {
+    "id": "p34",
+    "category": "Soft Drinks",
+    "price": 35,
+    "name": "Classic Mint & Lime Mojito",
+    "image": "./images/sobolo-drink.svg",
+    "alt": "Zero-proof mint and lime mojito",
+    "description": "Sparkling citrus refresher muddled with fresh garden mint leaves, lime juice, and crushed ice."
+  },
+  {
+    "id": "p35",
+    "category": "Sides",
+    "price": 25,
+    "name": "Creamy Garlic Coleslaw",
+    "image": "./images/Salads.jpg",
+    "alt": "Fresh creamy garlic coleslaw",
+    "description": "Crisp shredded cabbage and sweet carrots tossed in a light, tangy garlic-herb dressing."
+  },
+  {
+    "id": "p36",
+    "category": "Sides",
+    "price": 20,
+    "name": "House Pepper & BBQ Sauce Duo",
+    "image": "./images/sauces.svg",
+    "alt": "House smoky pepper and BBQ dipping sauces",
+    "description": "Two generous pots of our signature spicy green pepper sauce and smoky honey-BBQ dip."
+  },
+  {
+    "id": "p37",
+    "category": "Local Meals",
+    "price": 75,
+    "name": "Red Red & Sweet Fried Plantain",
+    "image": "./images/red-red.svg",
+    "alt": "Ghanaian red red black-eyed pea stew served with fried plantain",
+    "description": "Black-eyed peas simmered in a rich tomato and palm-oil stew, served with ripe fried plantain and gari."
+  },
+  {
+    "id": "p38",
+    "category": "Local Meals",
+    "price": 110,
+    "name": "Fufu & Goat Light Soup",
+    "image": "./images/fufu-light-soup.svg",
+    "alt": "Soft fufu served with spicy goat light soup",
+    "description": "Soft fufu served with fragrant tomato light soup and tender goat. Ask for your preferred spice level."
+  },
+  {
+    "id": "p39",
+    "category": "Rice",
+    "price": 95,
+    "name": "Jollof Rice",
+    "shortName": "Jollof",
+    "image": "./images/Jollof rice.jpg",
+    "alt": "Smoky Ghanaian jollof rice",
+    "description": "Rich tomato-spiced party jollof rice served with kelewele and shito."
+  },
+  {
+    "id": "p40",
+    "category": "Rice",
+    "price": 115,
+    "name": "Fried Rice",
+    "shortName": "Fried Rice",
+    "image": "./images/Fried Rice2.jpg",
+    "alt": "Special beef and shrimp fried rice",
+    "description": "Wok-tossed fragrant jasmine rice with tender beef strips, succulent shrimp, sweet corn, and crisp veggies."
+  },
+  {
+    "id": "p41",
+    "category": "Rice",
+    "price": 90,
+    "name": "Vegetable Fried Rice",
+    "shortName": "Veg Fried Rice",
+    "image": "./images/Fried Rice2.jpg",
+    "alt": "Vegetable fried rice with mixed vegetables",
+    "description": "Wok-tossed jasmine rice with carrots, peas, sweet corn, green beans, and onions."
+  },
+  {
+    "id": "p42",
+    "category": "Rice",
+    "price": 120,
+    "name": "Chicken Fried Rice",
+    "shortName": "Chicken Fried Rice",
+    "image": "./images/Fried Rice2.jpg",
+    "alt": "Chicken fried rice with grilled chicken",
+    "description": "Wok-tossed jasmine rice with diced grilled chicken, carrots, peas, sweet corn, and onions."
+  },
+  {
+    "id": "p43",
+    "category": "Rice",
+    "price": 130,
+    "name": "Beef Fried Rice",
+    "shortName": "Beef Fried Rice",
+    "image": "./images/Fried Rice2.jpg",
+    "alt": "Beef fried rice with tender beef strips",
+    "description": "Wok-tossed jasmine rice with tender beef strips, carrots, peas, sweet corn, and onions."
+  },
+  {
+    "id": "p44",
+    "category": "Rice",
+    "price": 35,
+    "name": "Plain Rice",
+    "shortName": "Plain Rice",
+    "image": "./images/Jollof rice.jpg",
+    "alt": "Plain steamed white rice",
+    "description": "Simple steamed white jasmine rice, perfect as a side for any grilled dish."
+  },
+  {
+    "id": "p50",
+    "category": "Salads",
+    "price": 65,
+    "name": "Vegetable Salad",
+    "image": "./images/Salads.jpg",
+    "alt": "Mixed vegetable salad with fresh greens",
+    "description": "Seasonal fresh vegetables on a bed of crisp lettuce with light vinaigrette."
+  },
+  {
+    "id": "p51",
+    "category": "Salads",
+    "price": 75,
+    "name": "Chicken Salad",
+    "image": "./images/Salads.jpg",
+    "alt": "Grilled chicken salad with fresh greens",
+    "description": "Tender grilled chicken strips over mixed greens, cherry tomatoes, and light dressing."
+  },
+  {
+    "id": "p52",
+    "category": "Salads",
+    "price": 55,
+    "name": "Coleslaw",
+    "image": "./images/Salads.jpg",
+    "alt": "Classic creamy coleslaw",
+    "description": "Shredded cabbage and carrots in our signature creamy dressing."
+  },
+  {
+    "id": "p53",
+    "category": "Salads",
+    "price": 70,
+    "name": "Fruit Salad",
+    "image": "./images/Salads.jpg",
+    "alt": "Fresh fruit salad seasonal selection",
+    "description": "Seasonal fresh fruits, cubed and served chilled."
+  },
+  {
+    "id": "p54",
+    "category": "Salads",
+    "price": 80,
+    "name": "Tuna Salad",
+    "image": "./images/Salads.jpg",
+    "alt": "Tuna salad with crisp greens",
+    "description": "Flaked tuna mixed with celery, mayo, and served on a bed of crisp lettuce."
+  },
+  {
+    "id": "p55",
+    "category": "Pizza",
+    "price": 75,
+    "name": "Classic Margherita",
+    "image": "./images/Pizza.jpg",
+    "alt": "Classic Margherita pizza",
+    "description": "Tomato sauce, mozzarella cheese, fresh basil, and olive oil on a thin crust."
+  },
+  {
+    "id": "p56",
+    "category": "Pizza",
+    "price": 85,
+    "name": "Chicken Pizza",
+    "image": "./images/Pizza.jpg",
+    "alt": "Chicken pizza with grilled chicken",
+    "description": "Grilled chicken strips, mozzarella, and BBQ sauce on a crispy crust."
+  },
+  {
+    "id": "p57",
+    "category": "Pizza",
+    "price": 80,
+    "name": "Pepperoni Pizza",
+    "image": "./images/Pizza.jpg",
+    "alt": "Pepperoni pizza",
+    "description": "Spicy pepperoni slices, mozzarella cheese, and tomato sauce."
+  },
+  {
+    "id": "p58",
+    "category": "Pizza",
+    "price": 90,
+    "name": "BBQ Chicken Pizza",
+    "image": "./images/Pizza.jpg",
+    "alt": "BBQ chicken pizza",
+    "description": "BBQ sauce, grilled chicken, red onions, and mozzarella cheese."
+  },
+  {
+    "id": "p59",
+    "category": "Pizza",
+    "price": 70,
+    "name": "Hawaiian Pizza",
+    "image": "./images/Pizza.jpg",
+    "alt": "Hawaiian pizza with pineapple",
+    "description": "Ham, pineapple chunks, mozzarella, and tomato sauce."
+  },
+  {
+    "id": "p60",
+    "category": "Pizza",
+    "price": 95,
+    "name": "Meat Lovers Pizza",
+    "image": "./images/Pizza.jpg",
+    "alt": "Meat lovers pizza",
+    "description": "Pepperoni, sausage, bacon, ham, and ground beef with mozzarella."
+  },
+  {
+    "id": "p61",
+    "category": "Pizza",
+    "price": 100,
+    "name": "Beef Supreme",
+    "image": "./images/Pizza.jpg",
+    "alt": "Beef supreme pizza",
+    "description": "Seasoned ground beef, mozzarella, and special steak sauce."
+  },
+  {
+    "id": "p62",
+    "category": "Pizza",
+    "price": 110,
+    "name": "TooGood Special Pizza",
+    "image": "./images/Pizza.jpg",
+    "alt": "TooGood special pizza",
+    "description": "Our chef's combination of meats, vegetables, and cheeses."
+  },
+  {
+    "id": "p63",
+    "category": "Burgers",
+    "price": 65,
+    "name": "Classic Beef",
+    "image": "./images/Burger.jpg",
+    "alt": "Classic beef burger",
+    "description": "100% beef patty, lettuce, tomato, onion, and special sauce on a sesame bun."
+  },
+  {
+    "id": "p64",
+    "category": "Burgers",
+    "price": 70,
+    "name": "Chicken",
+    "image": "./images/Burger.jpg",
+    "alt": "Chicken burger",
+    "description": "Grilled chicken patty, lettuce, mayo, and pickles on a toasted bun."
+  },
+  {
+    "id": "p65",
+    "category": "Burgers",
+    "price": 75,
+    "name": "Crispy Chicken",
+    "image": "./images/Burger.jpg",
+    "alt": "Crispy chicken burger",
+    "description": "Golden-fried chicken patty, lettuce, tomato, and ranch sauce."
+  },
+  {
+    "id": "p66",
+    "category": "Burgers",
+    "price": 70,
+    "name": "Cheeseburger",
+    "image": "./images/Burger.jpg",
+    "alt": "Cheeseburger",
+    "description": "Beef patty with melted cheddar, lettuce, onion, and special sauce."
+  },
+  {
+    "id": "p67",
+    "category": "Burgers",
+    "price": 85,
+    "name": "Double Beef",
+    "image": "./images/Burger.jpg",
+    "alt": "Double beef burger",
+    "description": "Two beef patties, double cheese, bacon, lettuce, and special sauce."
+  },
+  {
+    "id": "p68",
+    "category": "Burgers",
+    "price": 80,
+    "name": "BBQ Chicken",
+    "image": "./images/Burger.jpg",
+    "alt": "BBQ chicken burger",
+    "description": "Grilled chicken, BBQ sauce, onion rings, and cheddar cheese."
+  },
+  {
+    "id": "p69",
+    "category": "Burgers",
+    "price": 85,
+    "name": "Spicy Zinger",
+    "image": "./images/Burger.jpg",
+    "alt": "Spicy zinger burger",
+    "description": "Spicy chicken fillet, lettuce, tomato, and zinger sauce."
+  },
+  {
+    "id": "p70",
+    "category": "Burgers",
+    "price": 90,
+    "name": "TooGood Special",
+    "image": "./images/Burger.jpg",
+    "alt": "TooGood special burger",
+    "description": "Our chef's combination of patties, cheese, bacon, and special sauce."
+  },
+  {
+    "id": "p71",
+    "category": "Grills",
+    "price": 125,
+    "name": "Grilled Chicken",
+    "image": "./images/Chicken Salad.jpg",
+    "alt": "Freshly grilled chicken",
+    "description": "Juicy chicken marinated in our signature blend of herbs and spices, grilled over charcoal and served with spicy pepper sauce."
+  },
+  {
+    "id": "p72",
+    "category": "Grills",
+    "price": 155,
+    "name": "Grilled Tilapia",
+    "image": "./images/Grill Fish.jpg",
+    "alt": "Whole charcoal-grilled tilapia",
+    "description": "Fresh whole tilapia seasoned with authentic Ghanaian spices, charcoal-grilled and served with fresh pepper sauce."
+  },
+  {
+    "id": "p73",
+    "category": "Grills",
+    "price": 88,
+    "name": "BBQ Chicken Wings",
+    "image": "./images/grilled-meat.svg",
+    "alt": "Smoky BBQ grilled chicken wings",
+    "description": "Tender chicken wings grilled to perfection and coated in our delicious smoky barbecue sauce."
+  },
+  {
+    "id": "p74",
+    "category": "Grills",
+    "price": 80,
+    "name": "Beef Kebab",
+    "image": "./images/grilled-meat.svg",
+    "alt": "Spicy charcoal-grilled beef kebab",
+    "description": "Tender beef cubes marinated in a special blend of Ghanaian spices, skewered with onions and peppers, and grilled over charcoal."
+  }
+]

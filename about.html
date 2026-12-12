@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en-GH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Get to know the people, values and community behind Too Good Bites & Grill in New Edubiase, Ghana.">
+  <title>About Us | Too Good Bites &amp; Grill</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=55">
+  <link rel="stylesheet" href="mobile.css?v=29">
+  <link rel="stylesheet" href="about.css?v=9">
+  <link rel="stylesheet" href="page-typography.css?v=1">
+  <link rel="stylesheet" href="whatsapp-float.css?v=1">
+  <script src="search-utils.js?v=1" defer></script>
+  <script src="script.js?v=45" defer></script>
+</head>
+
+<body class="about-page">
+  <div class="announcement">
+    <span class="announce-location">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-13a7 7 0 1 0-14 0c0 6.8 7 13 7 13Zm0-9.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z" fill="currentColor"/></svg>
+      <span>New Edubiase, Ghana</span>
+    </span>
+    <div class="announcement-socials" role="group" aria-label="Social media">
+      <span class="social-icon" role="img" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+      </span>
+      <span class="social-icon" role="img" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.6 1.6-1.6h1.7V3.8c-.3 0-1.4-.1-2.7-.1-2.8 0-4.7 1.7-4.7 4.8V10H6.5v3h2.9v8h4.1Z" fill="currentColor"/></svg>
+      </span>
+      <a class="social-icon" href="https://wa.me/233595856187" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3ZM12.1 21.6c-1.7 0-3.4-.5-4.8-1.3l-.3-.2-3.9 1 1-3.8-.2-.4a9.7 9.7 0 1 1 8.2 4.7Zm5.3-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.1-1.3-.1-.1-.3-.2-.6-.4Z" fill="currentColor"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-top">
+      <a class="brand" href="index.html#home" aria-label="Too Good Bites & Grill home">
+        <img class="brand-logo" src="images/Too%20Good%20Bite%20and%20Grill%20Badge.png" alt="Too Good Bite and Grill">
+      </a>
+      <div class="header-search-wrap" id="headerSearchWrap">
+        <form class="header-search" id="headerSearchForm">
+          <input type="search" id="headerSearchInput" placeholder="Search products or categories..." autocomplete="off">
+          <button type="submit" aria-label="Search">⌕</button>
+        </form>
+        <div class="search-suggestions" id="searchSuggestions"></div>
+      </div>
+      <div class="header-actions">
+        <button class="cart-button" id="cartOpen" aria-label="Open order bag">
+          <span class="cart-icon">🛒</span><span class="cart-label">Order</span><span id="cartCount">0</span>
+        </button>
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation" aria-expanded="false">
+          <span class="hamburger-box"><span class="hamburger-inner"></span></span>
+        </button>
+      </div>
+    </div>
+    <div class="header-nav">
+      <nav id="navigation">
+        <a href="index.html#home" class="nav-link">Home</a>
+        <a href="index.html#catalogue" class="nav-link">Menu</a>
+        <a href="index.html#solutions" class="nav-link">Catering</a>
+        <a href="contact.html?type=booking" class="nav-link">Book a table</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="about">
+    <div class="about-breadcrumb container"><a href="index.html#home">Home</a><span>/</span><span aria-current="page">About us</span></div>
+
+    <section class="about-hero">
+      <div class="container about-hero-layout">
+        <div class="about-hero-copy">
+          <div class="eyebrow"><span></span> OUR STORY · NEW EDUBIASE, GHANA</div>
+          <h1>Good things<br>happen when<br><em>people come together.</em></h1>
+          <p>Too Good Bites &amp; Grill is a local restaurant shaped by the people behind it: a team that works together to make every visit, order and gathering feel welcoming.</p>
+          <div class="about-hero-actions">
+            <a class="about-primary-link" href="#team">Meet the team <span>↓</span></a>
+            <a class="about-secondary-link" href="contact.html">Get in touch <span>↗</span></a>
+          </div>
+          <div class="about-hero-location"><span></span> IN THE HEART OF NEW EDUBIASE, GHANA</div>
+        </div>
+        <div class="about-hero-media">
+          <div class="about-hero-media-topline"><span>THE PEOPLE OF TOO GOOD BITES</span><span>NEW EDUBIASE</span></div>
+          <img class="about-chef-illustration" src="images/Toy%20design.jpg" alt="Illustrated chef representing the people behind Too Good Bites" loading="lazy">
+          <div class="about-brand-stamp">
+            <img src="images/Too%20Good%20Bite%20and%20Grill%20Logo.png" alt="Too Good Bites &amp; Grill logo" loading="lazy">
+          </div>
+          <div class="about-hero-media-caption"><b>PEOPLE</b><i></i><b>PURPOSE</b><i></i><b>PLACE</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-story" id="story">
+      <div class="container about-story-layout">
+        <div class="about-story-heading">
+          <span class="about-section-index">01 / OUR STORY</span>
+          <h2>A local team.<br><em>A shared purpose.</em></h2>
+        </div>
+        <div class="about-story-copy">
+          <p class="about-story-lead">Too Good Bites &amp; Grill is built around a simple idea: a place feels special when people put care into making others feel at home.</p>
+          <p>From our home in New Edubiase, our team brings many hands and skills together. Preparation, cooking, taking orders and welcoming guests all play a part in the experience.</p>
+          <p>That shared effort is what we want every guest to feel, whether they join us in person, collect an order or plan a gathering with our team.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-principles" id="principles">
+      <div class="container">
+        <div class="about-section-heading">
+          <div><span class="about-section-index">02 / WHAT MAKES US, US</span><h2>The way we work<br><em>is who we are.</em></h2></div>
+          <p>These are the commitments our team brings to Too Good Bites every day, for one another and for the New Edubiase community.</p>
+        </div>
+        <div class="about-principle-grid">
+          <article><span>01</span><h3>One team, one welcome</h3><p>We share the work and help one another so every guest meets the same thoughtful Too Good Bites spirit.</p><i>WE MAKE IT HAPPEN TOGETHER</i></article>
+          <article><span>02</span><h3>Care you can feel</h3><p>We listen, pay attention and take pride in the details of each visit, collection and request.</p><i>EVERY GUEST MATTERS</i></article>
+          <article><span>03</span><h3>Proud to be local</h3><p>New Edubiase is our home. The people here inspire the way we show up and serve.</p><i>MADE WITH OUR COMMUNITY</i></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-team" id="team">
+      <div class="container about-team-layout">
+        <div class="about-team-intro">
+          <span class="about-section-index">03 / HOW WE COME TOGETHER</span>
+          <h2>Many hands.<br><em>One Too Good.</em></h2>
+          <p>Our kitchen and guest-facing teams work side by side to make each visit and order feel considered from start to finish.</p>
+          <a class="about-secondary-link" href="contact.html">Say hello to our team <span>↗</span></a>
+        </div>
+        <div class="about-team-roles">
+          <article><span>01</span><div><h3>Preparation</h3><p>Our kitchen team gets each service ready with care, coordination and attention to detail.</p></div><b aria-hidden="true">&#8599;</b></article>
+          <article><span>02</span><div><h3>Kitchen &amp; grill</h3><p>Our cooks bring experience and focus to the work that gives Too Good Bites its character.</p></div><b aria-hidden="true">&#8599;</b></article>
+          <article><span>03</span><div><h3>Guest experience</h3><p>Our service team helps every guest feel welcome, from the first question to the final handoff.</p></div><b aria-hidden="true">&#8599;</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-team-gallery" id="team-gallery" aria-labelledby="team-gallery-title">
+      <div class="container">
+        <div class="about-team-gallery-heading">
+          <div><span class="about-section-index">04 / THE PEOPLE OF TOO GOOD BITES</span><h2 id="team-gallery-title">A team that makes<br><em>you feel welcome.</em></h2></div>
+          <p>Every familiar face, helping hand and warm welcome is part of the Too Good Bites story. We’re proud of the people who make this place what it is.</p>
+        </div>
+        <div class="about-team-gallery-grid">
+          <figure class="about-team-photo about-team-photo-feature">
+            <img src="images/Toy%20design.jpg" alt="Illustrated chef representing the people and craft behind Too Good Bites" loading="lazy">
+            <figcaption><span>THE HEART OF OUR KITCHEN</span><b>Made possible by people.</b></figcaption>
+          </figure>
+          <div class="about-team-gallery-note">
+            <span class="about-team-gallery-mark" aria-hidden="true">TG</span>
+            <span class="about-section-index">OUR PEOPLE, OUR PRIDE</span>
+            <h3>Every role has a face. Every face has a story.</h3>
+            <p>We’re looking forward to sharing more portraits of the real people behind Too Good Bites. For now, this illustration celebrates the care and craft our team brings to work.</p>
+            <a href="contact.html">Come say hello <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-service" id="service">
+      <div class="container">
+        <div class="about-service-heading"><span class="about-section-index">05 / HOW WE WELCOME YOU</span><h2>Good company starts<br><em>with a warm welcome.</em></h2></div>
+        <div class="about-service-grid">
+          <a href="contact.html?type=booking"><span>01</span><b>Dine in</b><small>Spend time with us in New Edubiase.</small><i>Book a table ↗</i></a>
+          <a href="contact.html?type=request"><span>02</span><b>Pickup</b><small>Choose collection and our team will guide you.</small><i>Get in touch ↗</i></a>
+          <a href="contact.html?type=request&amp;service=Home%20or%20office%20food%20delivery"><span>03</span><b>Delivery</b><small>Ask our team about delivery in the area.</small><i>Ask about delivery ↗</i></a>
+          <a href="contact.html?type=request"><span>04</span><b>Catering</b><small>Talk with us about support for your gathering.</small><i>Plan an event ↗</i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="index.html#home"><img class="brand-logo" src="images/Too%20Good%20Bite%20and%20Grill%20Badge.png" alt="Too Good Bite and Grill"></a>
+        <p>Too Good Bites is made possible by our New Edubiase team and the care they bring to every guest.</p>
+      </div>
+      <div><b>Our people</b><a href="#story">Our story</a><a href="#principles">What guides us</a><a href="#team">How we work</a><a href="#team-gallery">Meet our team</a></div>
+      <div>
+        <b>Categories</b>
+        <a href="category.html?category=salads">Salads</a>
+        <a href="category.html?category=rice">Rice</a>
+        <a href="category.html?category=banku">Fries</a>
+        <a href="category.html?category=grilled">Grilled Foods</a>
+        <a href="category.html?category=drinks">Drinks</a>
+        <a href="category.html?category=pizza">Pizza</a>
+        <a href="category.html?category=burgers">Burgers</a>
+        <a href="category.html?category=platters">Sharing Platters</a>
+      </div>
+      <div><b>Contact</b><span>New Edubiase, Ghana</span><span>Dine-in · Pickup · Delivery</span><a href="tel:+233595856187">+233 59 585 6187</a><a href="mailto:hello@toogoodbites.com">hello@toogoodbites.com</a><a href="contact.html">Contact page ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Too Good Bites &amp; Grill. All rights reserved.</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true" aria-label="Main navigation">
+    <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+    <div class="mobile-nav-panel">
+      <div class="mobile-nav-header">
+        <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close navigation">×</button>
+        <a href="index.html#home" class="mobile-brand"><img class="brand-logo" src="images/Too%20Good%20Bite%20and%20Grill%20Badge.png" alt="Too Good Bite and Grill"></a>
+      </div>
+      <ul class="mobile-nav-list" role="menubar">
+        <li role="none"><a href="index.html#home" class="mobile-nav-link" role="menuitem">Home</a></li>
+        <li role="none"><a href="index.html#catalogue" class="mobile-nav-link" role="menuitem">Menu</a></li>
+        <li role="none"><a href="index.html#solutions" class="mobile-nav-link" role="menuitem">Catering</a></li>
+        <li role="none"><a href="contact.html?type=booking" class="mobile-nav-link" role="menuitem">Book a table</a></li>
+        <li role="none"><a href="contact.html" class="mobile-nav-link" role="menuitem">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-divider"></div>
+      <div class="mobile-nav-contact">
+        <p class="mobile-nav-label">Get in touch</p>
+        <a href="tel:+233595856187" class="mobile-nav-contact-item"><span>☎</span> +233 59 585 6187</a>
+        <a href="mailto:hello@toogoodbites.com" class="mobile-nav-contact-item"><span>✉</span> hello@toogoodbites.com</a>
+        <a href="contact.html" class="mobile-nav-contact-item"><span>↗</span> Contact page</a>
+      </div>
+      <div class="mobile-nav-actions">
+        <button class="mobile-nav-btn primary" id="mobileCartOpen"><span>🛒</span> View Order <span id="mobileCartCount">0</span></button>
+        <a href="https://wa.me/233595856187" class="mobile-nav-btn secondary" target="_blank" rel="noopener"><span>✳</span> Order on WhatsApp</a>
+      </div>
+    </div>
+  </nav>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Order bag" aria-hidden="true">
+    <div class="drawer-head"><div><small>YOUR SELECTION</small><h3>Your order <span id="drawerCount">0</span></h3></div><button class="close-btn" id="cartClose" aria-label="Close order bag">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom">
+      <div class="subtotal"><span>Estimated subtotal</span><b id="cartTotal">GH₵ 0.00</b></div>
+      <p>Spice preferences, sides and delivery fees are confirmed with our kitchen.</p>
+      <button class="button primary checkout" id="checkout">Send order on WhatsApp ↗</button>
+      <a class="button checkout-call" href="tel:+233595856187">☎ Call to Order</a>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <a class="whatsapp-float" href="https://wa.me/233595856187?text=Hello%20Too%20Good%20Bites%20%26%20Grill" target="_blank" rel="noopener" aria-label="Chat with Too Good Bites on WhatsApp" title="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.83 11.83 0 0 0 12.1 0C5.57 0 .26 5.31.26 11.84c0 2.09.55 4.13 1.6 5.93L.16 24l6.38-1.67a11.83 11.83 0 0 0 5.56 1.39h.01c6.53 0 11.84-5.31 11.84-11.84 0-3.16-1.23-6.13-3.43-8.4ZM12.1 21.7h-.01a9.83 9.83 0 0 1-5.01-1.37l-.36-.21-3.79.99 1.01-3.69-.23-.38a9.83 9.83 0 1 1 8.39 4.66Zm5.39-7.37c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.65.15-.2.29-.75.95-.92 1.14-.17.2-.34.22-.63.08-.29-.15-1.23-.45-2.34-1.44-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.51.14-.17.19-.29.29-.49.1-.2.05-.37-.02-.52-.08-.15-.65-1.57-.9-2.15-.24-.57-.48-.49-.65-.5h-.56c-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.43 0 1.44 1.04 2.82 1.19 3.01.15.2 2.05 3.13 4.97 4.39.69.3 1.23.48 1.65.61.69.22 1.31.19 1.8.12.55-.08 1.73-.71 1.97-1.39.24-.69.24-1.28.17-1.4-.07-.12-.27-.2-.56-.34Z"/></svg>
+  </a>
+</body>
+</html>
+
